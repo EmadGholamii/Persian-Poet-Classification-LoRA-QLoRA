@@ -1,0 +1,4 @@
+split,raw_rows,missing_text,blank_text_after_normalization,historical_rows,duplicate_excess_rows,unique_texts,clean_rows,classes
+train,10000,3,0,9997,21,9976,9976,20
+val,5000,0,0,5000,5,4995,4974,20
+test,2000,0,0,2000,2,1998,1983,20

@@ -1,0 +1,5 @@
+method,rank,source_notebook,epochs_run,best_val_epoch,best_val_macro_f1,total_params_reported,trainable_params,adapter_params,classifier_params,test_loss,test_accuracy,test_macro_f1,test_micro_f1,train_time_sec,peak_gpu_allocated_mib,test_samples,test_correct,test_macro_precision,test_macro_recall,adapter_scope,split_policy
+lora,8,hw2-p2.ipynb,5,5,0.8379,118925588,826388,811008,15380,0.3264,0.8995,0.8266,0.8995,5202.01,13489.03,2000,1799,0.85226301,0.81168486,original_attention_and_mlp_c_proj,historical
+lora,16,hw2-p2.ipynb,5,5,0.8349,119736596,1637396,1622016,15380,0.3022,0.9,0.8214,0.9,5208.3,13516.18,2000,1800,0.86127311,0.80043025,original_attention_and_mlp_c_proj,historical
+qlora,8,hw2-p3.ipynb,5,5,0.8323,76458260,826388,811008,15380,0.3203,0.8965,0.8229,0.8965,4910.24,13363.92,2000,1793,0.84144728,0.81175652,original_attention_and_mlp_c_proj,historical
+qlora,16,hw2-p3.ipynb,5,5,0.8333,77269268,1637396,1622016,15380,0.3004,0.9015,0.8188,0.9015,4913.54,13435.38,2000,1803,0.85569947,0.79845766,original_attention_and_mlp_c_proj,historical
