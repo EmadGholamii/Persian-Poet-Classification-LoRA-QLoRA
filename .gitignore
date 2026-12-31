@@ -1,0 +1,31 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Local dataset (keep instructions)
+data/*
+!data/README.md
+
+# Model weights and experiment artifacts
+runs/
+models/
+checkpoints/
+.cache/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.log
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
